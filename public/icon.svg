@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <radialGradient id="navyBg" cx="50%" cy="42%" r="68%">
+      <stop offset="0%" stop-color="#17243b" />
+      <stop offset="100%" stop-color="#0b111d" />
+    </radialGradient>
+    <linearGradient id="goldFoil" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#a67c36" />
+      <stop offset="35%" stop-color="#f5dfa8" />
+      <stop offset="68%" stop-color="#e2bd73" />
+      <stop offset="100%" stop-color="#9e7430" />
+    </linearGradient>
+    <linearGradient id="goldSoft" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#b88d42" stop-opacity="0.35" />
+      <stop offset="50%" stop-color="#f5dfa8" stop-opacity="0.7" />
+      <stop offset="100%" stop-color="#b88d42" stop-opacity="0.35" />
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" fill="url(#navyBg)" />
+  <rect x="44" y="44" width="424" height="424" rx="78" fill="none" stroke="url(#goldFoil)" stroke-width="10" />
+  <rect x="66" y="66" width="380" height="380" rx="58" fill="none" stroke="url(#goldSoft)" stroke-width="3" />
+  <polygon points="256,56 266,66 256,76 246,66" fill="url(#goldFoil)" />
+  <polygon points="256,436 266,446 256,456 246,446" fill="url(#goldFoil)" />
+  <g fill="url(#goldFoil)">
+    <rect x="164" y="150" width="42" height="212" rx="4" />
+    <rect x="306" y="150" width="42" height="212" rx="4" />
+    <rect x="190" y="242" width="132" height="28" />
+    <rect x="150" y="148" width="70" height="14" rx="3" />
+    <rect x="150" y="350" width="70" height="14" rx="3" />
+    <rect x="292" y="148" width="70" height="14" rx="3" />
+    <rect x="292" y="350" width="70" height="14" rx="3" />
+    <polygon points="256,232 280,256 256,280 232,256" />
+  </g>
+  <polygon points="256,244 268,256 256,268 244,256" fill="#0f1727" />
+</svg>

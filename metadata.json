@@ -1,0 +1,8 @@
+{
+  "name": "Danh Thiếp Số — Nguyễn Phi Hùng",
+  "description": "Danh thiếp số 3D sang trọng (PWA) của Nguyễn Phi Hùng — Founder & CEO. Tích hợp mã QR động lưu danh bạ vCard, Zalo, gọi điện, Facebook và công cụ tạo icon màn hình chính.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

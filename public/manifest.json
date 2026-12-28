@@ -1,0 +1,33 @@
+{
+  "id": "./",
+  "name": "Danh Thiếp Số — Nguyễn Phi Hùng",
+  "short_name": "Card Hùng",
+  "description": "Danh thiếp số 3D của Nguyễn Phi Hùng — Founder & CEO. Tự tin tiêu dùng • Giải pháp tài chính & Công nghệ thông minh.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0d1524",
+  "background_color": "#0b111d",
+  "lang": "vi",
+  "icons": [
+    {
+      "src": "./icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "./icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
